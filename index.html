@@ -115,6 +115,19 @@
             </article>
 
             <article class="panel project" data-rise>
+                <a class="project-shot" href="https://github.com/martinw500/nba-fantasy-trader" target="_blank" rel="noopener" tabindex="-1">
+                    <img src="assets/projects/fantasygm.png" width="1024" height="640" loading="lazy" alt="Fantasy GM's trade screen on its demo league: your roster beside another team's, each player with a value for your build">
+                </a>
+                <div class="project-body">
+                    <h3>Fantasy GM</h3>
+                    <p class="project-kind">Fantasy basketball advisor</p>
+                    <p>A local app for my Yahoo NBA fantasy league. Every 15 minutes it pulls the league through a read-only Yahoo login, then scores trades for both teams and plans waiver pickups around the week's games. It also simulates the weekly matchup and the playoff and title odds, and replays saved snapshots of the league to backtest its waiver picks. An AI GM chat answers from the same numbers.</p>
+                    <p class="project-stack">Python, pandas, nba_api, Yahoo Fantasy API</p>
+                    <p class="project-links"><a href="https://github.com/martinw500/nba-fantasy-trader" target="_blank" rel="noopener">Code</a></p>
+                </div>
+            </article>
+
+            <article class="panel project" data-rise>
                 <a class="project-shot" href="https://nutritracker-mocha.vercel.app" target="_blank" rel="noopener" tabindex="-1">
                     <img src="assets/projects/nutritracker.jpg" width="1280" height="800" loading="lazy" alt="NutriTracker's daily view: energy against need, macronutrient bars and nutrients that need attention">
                 </a>
@@ -150,19 +163,6 @@
                     <p>A dozen small tools in one site: file conversion, OCR, transcription, PDF signing. Almost everything runs in your browser, so your files stay on your device; only the downloaders use a small Python backend. Jest runs in CI.</p>
                     <p class="project-stack">JavaScript, Python, Jest, Vercel</p>
                     <p class="project-links"><a href="https://useful-tool-hub.vercel.app" target="_blank" rel="noopener">Use it</a><a href="https://github.com/martinw500/UTH" target="_blank" rel="noopener">Code</a></p>
-                </div>
-            </article>
-
-            <article class="panel project" data-rise>
-                <a class="project-shot" href="https://martinw500.github.io/Math-Quiz-Generator/" target="_blank" rel="noopener" tabindex="-1">
-                    <img src="assets/projects/mathquiz.jpg" width="1280" height="800" loading="lazy" alt="Math Quiz's new-quiz screen: four game modes, presets, difficulty and question sliders">
-                </a>
-                <div class="project-body">
-                    <h3>Math Quiz</h3>
-                    <p class="project-kind">Quiz app</p>
-                    <p>A math quiz with four modes, including a daily challenge that gives everyone the same questions. It tracks XP, levels and 18 achievements.</p>
-                    <p class="project-stack">React, styled-components</p>
-                    <p class="project-links"><a href="https://martinw500.github.io/Math-Quiz-Generator/" target="_blank" rel="noopener">Try it</a><a href="https://github.com/martinw500/Math-Quiz-Generator" target="_blank" rel="noopener">Code</a></p>
                 </div>
             </article>
 
@@ -260,10 +260,11 @@
                 <p class="job-org">A stealth AI infrastructure startup</p>
                 <ul>
                     <li>Wrote a Go test harness whose in-memory adapters drive reads, idempotent replays, identity denials and adapter panics through the team's 11-step dispatcher without Docker.</li>
-                    <li>Rebuilt the live product demo, where AI agents query Postgres through access policies, human approvals and an audit trail.</li>
+                    <li>Set up the MVP's AWS deployment, then built the private beta: each agent's token names the user who owns it, users sign in from Claude Desktop, Cursor and VS Code, and an LLM judge decides approval requests.</li>
+                    <li>Built the live product demo on Neon Postgres, where AI agents query company data through access policies, human approvals and an audit trail.</li>
                     <li>Ran the technical review for the first enterprise deal.</li>
                 </ul>
-                <p class="project-stack">Go, Postgres, Docker</p>
+                <p class="project-stack">Go, Postgres, Docker, AWS</p>
             </article>
         </div>
         <div class="panel strip" data-rise>
